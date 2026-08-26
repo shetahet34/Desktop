@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHARUSAT Student Events</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #183b56;
+            background: #fffaf3;
+        }
+        header {
+            padding: 20px;
+            color: white;
+            background: #164e63;
+            text-align: center;
+        }
+        nav { margin-top: 12px; }
+        nav a {
+            margin: 0 8px;
+            color: white;
+            text-decoration: none;
+        }
+        nav a:hover { text-decoration: underline; }
+        main {
+            width: 90%;
+            max-width: 850px;
+            margin: 40px auto;
+            text-align: center;
+        }
+        .intro, .event {
+            padding: 20px;
+            background: white;
+            border: 1px solid #eadfd2;
+            border-radius: 5px;
+        }
+        .intro { border-top: 4px solid #e76f51; }
+        .events {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 25px;
+        }
+        .event { flex: 1 1 210px; }
+        .event h2 { color: #164e63; font-size: 1.15rem; }
+        .button {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 9px 14px;
+            color: white;
+            background: #e76f51;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+        .button:hover { background: #c9573d; }
+        footer {
+            padding: 20px;
+            color: white;
+            background: #164e63;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CHARUSAT</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="#events">Events</a>
+            <a href="index.html">Registration</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="intro">
+            <h2>Student Events</h2>
+            <p>Discover upcoming events and join your college community.</p>
+            <a class="button" href="#events">View Events</a>
+        </section>
+        <section id="events">
+            <h2>Upcoming Events</h2>
+            <div class="events">
+                <article class="event"><h2>Technical Seminar</h2><p>5 September 2026<br>Seminar Hall</p><a class="button" href="index.html">Register</a></article>
+                <article class="event"><h2>Hackathon</h2><p>12 September 2026<br>Innovation Lab</p><a class="button" href="index.html">Register</a></article>
+                <article class="event"><h2>Web Development Workshop</h2><p>19 September 2026<br>Computer Lab 2</p><a class="button" href="index.html">Register</a></article>
+            </div>
+        </section>
+    </main>
+    <footer id="contact">CHARUSAT, Anand | &copy; 2026 Student Events</footer>
+</body>
